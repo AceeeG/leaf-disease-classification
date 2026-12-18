@@ -1,0 +1,111 @@
+{
+  "model": "SVM",
+  "test_accuracy": 0.940959409594096,
+  "test_macro_f1": 0.9410322256573533,
+  "validation_macro_f1": {
+    "SVM": 0.947438237737455,
+    "RandomForest": 0.8976501544367375
+  },
+  "classes": [
+    "Apple_Black_rot",
+    "Apple_healthy",
+    "Apple_rust",
+    "Apple_scab",
+    "Grape_Black_rot",
+    "Grape_Esca",
+    "Grape_healthy",
+    "Grape_spot"
+  ],
+  "confusion_matrix": [
+    [
+      90,
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      2,
+      226,
+      1,
+      16,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      40,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      1,
+      1,
+      87,
+      3,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      2,
+      0,
+      2,
+      164,
+      5,
+      2,
+      1
+    ],
+    [
+      6,
+      0,
+      0,
+      0,
+      10,
+      190,
+      0,
+      2
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      62,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      161
+    ]
+  ],
+  "confusion_labels": [
+    "Apple_Black_rot",
+    "Apple_healthy",
+    "Apple_rust",
+    "Apple_scab",
+    "Grape_Black_rot",
+    "Grape_Esca",
+    "Grape_healthy",
+    "Grape_spot"
+  ]
+}
